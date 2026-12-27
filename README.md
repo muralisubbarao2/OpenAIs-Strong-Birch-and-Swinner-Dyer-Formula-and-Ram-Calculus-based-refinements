@@ -19,11 +19,11 @@ an independent proof of strong BSD.
 
 OpenAI published an earlier paper on BSD on 12/19/2026 here:
 https://github.com/openai/math/blob/main/history.md#december-19-2026 .
-I made refinements to that paper posted the full report here:
+I made refinements to that paper and posted the full report on 12/20/2026 here:
 https://github.com/muralisubbarao2/Improved-results-on-4-OpenAI-papers-on-Birch-Tate-Riemann-elliptic-and-Tate-conjecture
- Now, in response to my prompt for preparing a refinement to the Strong BSD paper posted on 12/25/2026 here:
- https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026
- one subsection in the full report posted here says
+ Now, in response to my prompt for preparing a refinement to the Strong BSD paper posted on 12/25/2026 here by OpenAI:
+ https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026 , 
+ one subsection in the full report prepared by OpenAI's own GPT 6.3 Astra Extra High and posted here says
  "2.3 Similarity is not evidence of derivation
 There are concrete parallels: normalized jets and triangular substitution (OpenAI §§3,23), elimination
 on an ordered finite system (§5), positive moments and support control (§23), and cancellation
@@ -35,5 +35,5 @@ establish when an idea was developed or what was read. The evidence supports a m
 comparison, not an attribution of influence."
 
 I am asking OpenAI for a full investigation of this issue by an independent expert committee and 
-ask that OpenAI cite my work on this topic and refrain from using my work without attribution.
+I ask that OpenAI cite my work on this topic and refrain from using my work without attribution in the future.
  
